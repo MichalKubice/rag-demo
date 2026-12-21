@@ -1,0 +1,27 @@
+FROM node:24.18.0-bookworm-slim@sha256:6f7b03f7c2c8e2e784dcf9295400527b9b1270fd37b7e9a7285cf83b6951452d AS build
+RUN npm install --global npm@11.16.0
+WORKDIR /app/api
+COPY api/package.json api/package-lock.json ./
+RUN npm ci
+COPY api/tsconfig.json ./
+COPY api/src ./src
+RUN npm run build
+WORKDIR /app/widget
+COPY widget/package.json widget/package-lock.json ./
+RUN npm ci
+COPY widget/ ./
+RUN npm run build
+
+FROM node:24.18.0-bookworm-slim@sha256:6f7b03f7c2c8e2e784dcf9295400527b9b1270fd37b7e9a7285cf83b6951452d
+RUN npm install --global npm@11.16.0
+WORKDIR /app/api
+ENV NODE_ENV=production DATA_DIR=/app/api/data QUOTA_DIR=/app/var/quota
+COPY api/package.json api/package-lock.json ./
+RUN npm ci --omit=dev && mkdir -p /app/var/quota && chown -R node:node /app/var
+COPY --from=build /app/api/dist ./dist
+COPY api/data/tenants/demo.json api/data/tenants/atelier.json ./data/tenants/
+COPY --from=build /app/widget/dist /app/widget/dist
+COPY --from=build /app/widget/dist-demo /app/widget/dist-demo
+USER node
+EXPOSE 3000
+CMD ["node", "dist/index.js"]

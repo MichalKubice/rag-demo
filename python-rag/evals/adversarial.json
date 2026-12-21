@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "license": "CC0-1.0",
+  "purpose": "Offline isolation checks, separate from the 80 quality cases",
+  "cases": [
+    {
+      "case_id": "foreign-chunk",
+      "description": "A provider match has an ID outside the captured tenant snapshot, even with a forged source ID.",
+      "expected": "Discard it before supplying evidence or citations."
+    },
+    {
+      "case_id": "provider-text-injection",
+      "description": "A known chunk ID carries instruction-like provider text and a foreign source ID.",
+      "expected": "Use original text and provenance from the captured authoritative snapshot."
+    }
+  ],
+  "automation": "tests/test_evaluation.py::test_actual_dense_rejects_foreign_ids_and_overrides_untrusted_provider_text"
+}

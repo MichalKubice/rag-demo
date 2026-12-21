@@ -1,0 +1,61 @@
+name: rag-demo
+services:
+  python:
+    image: rag-demo-python:local
+    build:
+      context: .
+      dockerfile: Dockerfile.python
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      PINECONE_API_KEY: ${PINECONE_API_KEY:-}
+      INDEX_NAME: ${INDEX_NAME:-}
+      PINECONE_HOST: ${PINECONE_HOST:-}
+      RAG_SERVICE_TOKEN: ${RAG_SERVICE_TOKEN:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-text-embedding-3-small}
+      EMBEDDING_DIMENSIONS: ${EMBEDDING_DIMENSIONS:-1536}
+      INDEX_METRIC: ${INDEX_METRIC:-cosine}
+      DEPLOYMENT_ID: ${DEPLOYMENT_ID:-rag-demo}
+      RETRIEVAL_MODE: ${RETRIEVAL_MODE:-dense}
+      INFERENCE_ENABLED: ${INFERENCE_ENABLED:-true}
+      PUBLIC_MODE: 'true'
+    volumes:
+      - manifests:/app/var/rag
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 20s
+    mem_limit: 1g
+    pids_limit: 128
+    init: true
+  node:
+    image: rag-demo-node:local
+    build:
+      context: .
+      dockerfile: Dockerfile.node
+    ports:
+      - '127.0.0.1:${PORT:-3000}:3000'
+    environment:
+      RAG_SERVICE_URL: ${RAG_SERVICE_TOKEN:+http://python:8000}
+      RAG_SERVICE_TOKEN: ${RAG_SERVICE_TOKEN:-}
+      ADMIN_TOKEN: ${ADMIN_TOKEN:-}
+      DAILY_ATTEMPTS: ${DAILY_ATTEMPTS:-100}
+      INFERENCE_ENABLED: ${INFERENCE_ENABLED:-true}
+    volumes:
+      - quota:/app/var/quota
+    depends_on:
+      python:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, node, -e, "fetch('http://127.0.0.1:3000/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    mem_limit: 512m
+    pids_limit: 64
+    init: true
+volumes:
+  manifests:
+  quota:

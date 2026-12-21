@@ -1,0 +1,18 @@
+FROM python:3.12.13-slim-bookworm@sha256:4766d8b510c428e595d74b9cc5bbb2fae8e26316fffb4adc89908d79aacd58a2
+RUN pip install --no-cache-dir uv==0.10.9
+WORKDIR /app/python-rag
+COPY python-rag/pyproject.toml python-rag/uv.lock python-rag/.python-version ./
+COPY python-rag/app ./app
+COPY python-rag/evals ./evals
+RUN uv sync --locked --no-dev --python /usr/local/bin/python3.12
+COPY tools/tokenizer-assets.py /app/tools/
+RUN TIKTOKEN_CACHE_DIR=/app/tokenizers .venv/bin/python /app/tools/tokenizer-assets.py
+COPY examples /app/examples
+COPY api/data/tenants/demo.json api/data/tenants/atelier.json /app/api/data/tenants/
+RUN mkdir -p /app/var/rag && useradd --uid 1000 --create-home rag && chown -R rag:rag /app/var
+ENV PATH=/app/python-rag/.venv/bin:$PATH PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
+    TIKTOKEN_CACHE_DIR=/app/tokenizers SOURCE_ROOT=/app/examples TENANT_DATA_DIR=/app/api/data/tenants \
+    STATE_ROOT=/app/var/rag
+USER rag
+EXPOSE 8000
+CMD ["python", "-m", "app.main"]

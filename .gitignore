@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+dist/
+build/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.vite/
+.env
+.env.*
+.DS_Store
+var/
+plan/
+CLAUDE.md

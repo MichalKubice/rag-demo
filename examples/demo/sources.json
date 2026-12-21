@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "kind": "markdown",
+      "path": "obchod.md"
+    },
+    {
+      "kind": "text",
+      "path": "kontakt.txt",
+      "title": "Kontakt obchodu"
+    },
+    {
+      "kind": "pdf",
+      "path": "zaruka.pdf",
+      "title": "Záruka a servis"
+    },
+    {
+      "kind": "markdown",
+      "path": "platby.md"
+    },
+    {
+      "kind": "markdown",
+      "path": "sklad.md"
+    },
+    {
+      "kind": "markdown",
+      "path": "opravny-program.md"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+RAG_SERVICE_URL=http://127.0.0.1:8000
+# Shared secret, must match the Python service.
+RAG_SERVICE_TOKEN=
+ADMIN_TOKEN=
+DAILY_ATTEMPTS=100
+QUOTA_DIR=../var/quota

@@ -1,0 +1,32 @@
+name: RAG demo checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.18.0'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.13'
+      - run: npm install --global npm@11.16.0
+      - run: pip install uv==0.10.9
+      - run: npm ci --prefix api && npm ci --prefix widget
+      - run: uv sync --locked --project python-rag --python 3.12.13
+      - name: Prepare public tokenizer assets with SHA256 verification
+        run: TIKTOKEN_CACHE_DIR="$RUNNER_TEMP/tokenizers" python tools/tokenizer-assets.py
+      - name: Offline behavior/build checks
+        run: TIKTOKEN_CACHE_DIR="$RUNNER_TEMP/tokenizers" make check
+      - name: Build and start without provider configuration
+        run: make demo
+      - name: Confirm keyless liveness and unavailable readiness
+        run: |
+          curl -fsS http://127.0.0.1:3000/health
+          test "$(curl -sS -o /dev/null -w '%{http_code}' http://127.0.0.1:3000/ready)" = 503
+          if make smoke; then exit 1; fi

@@ -1,0 +1,12 @@
+# Used by `docker compose --env-file settings.example`. Copy to your shell or a private env file and fill in the keys.
+OPENAI_API_KEY=
+PINECONE_API_KEY=
+INDEX_NAME=
+PINECONE_HOST=
+RAG_SERVICE_TOKEN=
+ADMIN_TOKEN=
+OPENAI_MODEL=gpt-4o-mini
+EMBEDDING_MODEL=text-embedding-3-small
+RETRIEVAL_MODE=dense
+DAILY_ATTEMPTS=100
+PORT=3000

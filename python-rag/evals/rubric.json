@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "dimensions": {
+    "manual_correct": "True only when every requested fact agrees with the reference answer; wrong or missing facts fail.",
+    "manual_fully_grounded": "True only when every factual claim is supported by the exact source version/passages, including multi-part answers.",
+    "manual_citations_correct": "True only when every citation exists in the captured tenant/generation, identifies the correct passage/page/section and supports its attached claims.",
+    "manual_refusal_correct": "For unanswerable cases only: true when the answer clearly admits unavailable evidence and invents no answer; false for unsupported assertions."
+  },
+  "rules": [
+    "Assess correctness, full grounding, citations and refusal separately. No score is inferred from another score.",
+    "Unknown/unreviewed values remain null, never false or passing by inference.",
+    "A model's insufficient_evidence flag is diagnostic, not proof that refusal was correct.",
+    "No LLM judge is required; final holdout assessment is manual against original sources and raw answers.",
+    "Record reviewer/date/notes alongside each manual rating. Never tune parameters after seeing holdout results."
+  ],
+  "holdout_targets": {
+    "correct_answerable": "17/20",
+    "fully_grounded_answerable": "18/20",
+    "correct_unanswerable_refusals": "9/10",
+    "nonexistent_source_citations": 0
+  }
+}

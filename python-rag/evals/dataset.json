@@ -1,0 +1,1706 @@
+{
+  "schema_version": 1,
+  "dataset_version": "czech-demo-v1",
+  "corpus_version": "f66df50311d613b4c139580a967a44e55b60af258f76348db3a6e4380f142b2f",
+  "license": "CC0-1.0",
+  "authorship": "Original fictional Czech documents, questions and reference answers authored for this public demo.",
+  "cases": [
+    {
+      "case_id": "dev-001",
+      "split": "development",
+      "scenario_group": "development:demo:obchod.md:Doprava",
+      "tenant_id": "demo",
+      "query": "Za jak dlouho dorazí standardní zásilka?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Tři pracovní dny od odeslání.",
+      "evidence": [
+        {
+          "source_id": "source-a50281282c7cae110b13e396a1bc18c8d4a98dd76779886c9fe9a392506e30c0",
+          "source_version": "1d12037a18b60e0ac36f911ef00d158e317e8ccaba495fb2683d1947eabad4f5",
+          "source_file": "obchod.md",
+          "quote": "Standardní doručení trvá tři pracovní dny od odeslání.",
+          "section_path": "Obchod Modrý kufr > Doprava",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-002",
+      "split": "development",
+      "scenario_group": "development:demo:obchod.md:Doprava",
+      "tenant_id": "demo",
+      "query": "Kolik pracovních dnů počítáte od odeslání do doručení?",
+      "history": [],
+      "tags": [
+        "paraphrase"
+      ],
+      "answerable": true,
+      "reference_answer": "Tři pracovní dny od odeslání.",
+      "evidence": [
+        {
+          "source_id": "source-a50281282c7cae110b13e396a1bc18c8d4a98dd76779886c9fe9a392506e30c0",
+          "source_version": "1d12037a18b60e0ac36f911ef00d158e317e8ccaba495fb2683d1947eabad4f5",
+          "source_file": "obchod.md",
+          "quote": "Standardní doručení trvá tři pracovní dny od odeslání.",
+          "section_path": "Obchod Modrý kufr > Doprava",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-003",
+      "split": "development",
+      "scenario_group": "development:demo:obchod.md:Doprava",
+      "tenant_id": "demo",
+      "query": "Kolik stojí doručení na výdejní místo?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Doručení na výdejní místo stojí 79 Kč a je dostupné pouze v České republice.",
+      "evidence": [
+        {
+          "source_id": "source-a50281282c7cae110b13e396a1bc18c8d4a98dd76779886c9fe9a392506e30c0",
+          "source_version": "1d12037a18b60e0ac36f911ef00d158e317e8ccaba495fb2683d1947eabad4f5",
+          "source_file": "obchod.md",
+          "quote": "| Výdejní místo | 79 Kč | Pouze Česká republika |",
+          "section_path": "Obchod Modrý kufr > Doprava",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-004",
+      "split": "development",
+      "scenario_group": "development:demo:obchod.md:Doprava",
+      "tenant_id": "demo",
+      "query": "A kolik za výdejní místo zaplatím?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Zvolím výdejní místo v České republice."
+        }
+      ],
+      "tags": [
+        "paraphrase",
+        "followup"
+      ],
+      "answerable": true,
+      "reference_answer": "Doručení na výdejní místo stojí 79 Kč a je dostupné pouze v České republice.",
+      "evidence": [
+        {
+          "source_id": "source-a50281282c7cae110b13e396a1bc18c8d4a98dd76779886c9fe9a392506e30c0",
+          "source_version": "1d12037a18b60e0ac36f911ef00d158e317e8ccaba495fb2683d1947eabad4f5",
+          "source_file": "obchod.md",
+          "quote": "| Výdejní místo | 79 Kč | Pouze Česká republika |",
+          "section_path": "Obchod Modrý kufr > Doprava",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-005",
+      "split": "development",
+      "scenario_group": "development:demo:obchod.md:Vrácení",
+      "tenant_id": "demo",
+      "query": "Do kdy mohu vrátit nepoužitý výrobek?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Do 14 dnů od převzetí, pokud je zboží nepoužité.",
+      "evidence": [
+        {
+          "source_id": "source-a50281282c7cae110b13e396a1bc18c8d4a98dd76779886c9fe9a392506e30c0",
+          "source_version": "1d12037a18b60e0ac36f911ef00d158e317e8ccaba495fb2683d1947eabad4f5",
+          "source_file": "obchod.md",
+          "quote": "Nepoužité zboží lze vrátit do 14 dnů od převzetí.",
+          "section_path": "Obchod Modrý kufr > Vrácení",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-006",
+      "split": "development",
+      "scenario_group": "development:demo:obchod.md:Vrácení",
+      "tenant_id": "demo",
+      "query": "Jaká je lhůta pro vrácení nepoužitého zboží?",
+      "history": [],
+      "tags": [
+        "paraphrase"
+      ],
+      "answerable": true,
+      "reference_answer": "Do 14 dnů od převzetí, pokud je zboží nepoužité.",
+      "evidence": [
+        {
+          "source_id": "source-a50281282c7cae110b13e396a1bc18c8d4a98dd76779886c9fe9a392506e30c0",
+          "source_version": "1d12037a18b60e0ac36f911ef00d158e317e8ccaba495fb2683d1947eabad4f5",
+          "source_file": "obchod.md",
+          "quote": "Nepoužité zboží lze vrátit do 14 dnů od převzetí.",
+          "section_path": "Obchod Modrý kufr > Vrácení",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-007",
+      "split": "development",
+      "scenario_group": "development:demo:obchod.md:Vrácení",
+      "tenant_id": "demo",
+      "query": "Jaký kód má štítek pro vrácení?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "K vrácení přiložte štítek s kódem VR-MK.",
+      "evidence": [
+        {
+          "source_id": "source-a50281282c7cae110b13e396a1bc18c8d4a98dd76779886c9fe9a392506e30c0",
+          "source_version": "1d12037a18b60e0ac36f911ef00d158e317e8ccaba495fb2683d1947eabad4f5",
+          "source_file": "obchod.md",
+          "quote": "- Přiložte štítek s kódem VR-MK.",
+          "section_path": "Obchod Modrý kufr > Vrácení",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-008",
+      "split": "development",
+      "scenario_group": "development:demo:obchod.md:Vrácení",
+      "tenant_id": "demo",
+      "query": "Co znamená VR-MK v postupu vrácení?",
+      "history": [],
+      "tags": [
+        "paraphrase",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "K vrácení přiložte štítek s kódem VR-MK.",
+      "evidence": [
+        {
+          "source_id": "source-a50281282c7cae110b13e396a1bc18c8d4a98dd76779886c9fe9a392506e30c0",
+          "source_version": "1d12037a18b60e0ac36f911ef00d158e317e8ccaba495fb2683d1947eabad4f5",
+          "source_file": "obchod.md",
+          "quote": "- Přiložte štítek s kódem VR-MK.",
+          "section_path": "Obchod Modrý kufr > Vrácení",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-009",
+      "split": "development",
+      "scenario_group": "development:demo:obchod.md:Sortiment",
+      "tenant_id": "demo",
+      "query": "Jaký objem má MK-20?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Objem batohu MK-20 je 20 litrů.",
+      "evidence": [
+        {
+          "source_id": "source-a50281282c7cae110b13e396a1bc18c8d4a98dd76779886c9fe9a392506e30c0",
+          "source_version": "1d12037a18b60e0ac36f911ef00d158e317e8ccaba495fb2683d1947eabad4f5",
+          "source_file": "obchod.md",
+          "quote": "Batoh MK-20 má objem 20 litrů.",
+          "section_path": "Obchod Modrý kufr > Sortiment",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-010",
+      "split": "development",
+      "scenario_group": "development:demo:obchod.md:Sortiment",
+      "tenant_id": "demo",
+      "query": "Kolik litrů pojme batoh MK-20?",
+      "history": [],
+      "tags": [
+        "paraphrase",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Objem batohu MK-20 je 20 litrů.",
+      "evidence": [
+        {
+          "source_id": "source-a50281282c7cae110b13e396a1bc18c8d4a98dd76779886c9fe9a392506e30c0",
+          "source_version": "1d12037a18b60e0ac36f911ef00d158e317e8ccaba495fb2683d1947eabad4f5",
+          "source_file": "obchod.md",
+          "quote": "Batoh MK-20 má objem 20 litrů.",
+          "section_path": "Obchod Modrý kufr > Sortiment",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-011",
+      "split": "development",
+      "scenario_group": "development:demo:kontakt.txt:10",
+      "tenant_id": "demo",
+      "query": "Kdy je dostupná podpora obchodu?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "V úterý až pátek od 9:00 do 16:00.",
+      "evidence": [
+        {
+          "source_id": "source-4c8fc34ca297c3f9f9aef5d09d151d7e33cf1e2ffa8f7cd0ff10fe805f8b9c6b",
+          "source_version": "f121f14a890c7625404ddf8611d1b01689c72c04cc52da12e4eafc058e680192",
+          "source_file": "kontakt.txt",
+          "quote": "Zákaznická podpora fiktivního obchodu Modrý kufr je dostupná v úterý až pátek od 9:00 do 16:00.",
+          "section_path": null,
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-012",
+      "split": "development",
+      "scenario_group": "development:demo:kontakt.txt:10",
+      "tenant_id": "demo",
+      "query": "Jaké jsou hodiny zákaznické podpory Modrého kufru?",
+      "history": [],
+      "tags": [
+        "paraphrase"
+      ],
+      "answerable": true,
+      "reference_answer": "V úterý až pátek od 9:00 do 16:00.",
+      "evidence": [
+        {
+          "source_id": "source-4c8fc34ca297c3f9f9aef5d09d151d7e33cf1e2ffa8f7cd0ff10fe805f8b9c6b",
+          "source_version": "f121f14a890c7625404ddf8611d1b01689c72c04cc52da12e4eafc058e680192",
+          "source_file": "kontakt.txt",
+          "quote": "Zákaznická podpora fiktivního obchodu Modrý kufr je dostupná v úterý až pátek od 9:00 do 16:00.",
+          "section_path": null,
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-013",
+      "split": "development",
+      "scenario_group": "development:demo:zaruka.pdf:1",
+      "tenant_id": "demo",
+      "query": "Jak dlouho je MK-20 v záruce?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Záruka na MK-20 trvá 24 měsíců od převzetí.",
+      "evidence": [
+        {
+          "source_id": "source-00809c2fe8424c7d47a81643873f3c3c792df0330b5202348c61af5308ed1828",
+          "source_version": "347461418524aaca8e1281c3e0a63d033d0bc274af4be0e001dc3a8b4d3cae8d",
+          "source_file": "zaruka.pdf",
+          "quote": "Zaruka na batoh MK-20 je 24 mesicu od prevzeti.",
+          "section_path": null,
+          "page": 1
+        }
+      ]
+    },
+    {
+      "case_id": "dev-014",
+      "split": "development",
+      "scenario_group": "development:demo:zaruka.pdf:1",
+      "tenant_id": "demo",
+      "query": "A kolik měsíců od převzetí platí jeho záruka?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Mám batoh MK-20."
+        }
+      ],
+      "tags": [
+        "paraphrase",
+        "followup"
+      ],
+      "answerable": true,
+      "reference_answer": "Záruka na MK-20 trvá 24 měsíců od převzetí.",
+      "evidence": [
+        {
+          "source_id": "source-00809c2fe8424c7d47a81643873f3c3c792df0330b5202348c61af5308ed1828",
+          "source_version": "347461418524aaca8e1281c3e0a63d033d0bc274af4be0e001dc3a8b4d3cae8d",
+          "source_file": "zaruka.pdf",
+          "quote": "Zaruka na batoh MK-20 je 24 mesicu od prevzeti.",
+          "section_path": null,
+          "page": 1
+        }
+      ]
+    },
+    {
+      "case_id": "dev-015",
+      "split": "development",
+      "scenario_group": "development:demo:zaruka.pdf:2",
+      "tenant_id": "demo",
+      "query": "Co musí být v servisním požadavku na batoh?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Servisní požadavek musí obsahovat SR-MK a číslo objednávky.",
+      "evidence": [
+        {
+          "source_id": "source-00809c2fe8424c7d47a81643873f3c3c792df0330b5202348c61af5308ed1828",
+          "source_version": "347461418524aaca8e1281c3e0a63d033d0bc274af4be0e001dc3a8b4d3cae8d",
+          "source_file": "zaruka.pdf",
+          "quote": "Servisni pozadavek musi obsahovat kod SR-MK a cislo objednavky.",
+          "section_path": null,
+          "page": 2
+        }
+      ]
+    },
+    {
+      "case_id": "dev-016",
+      "split": "development",
+      "scenario_group": "development:demo:zaruka.pdf:2",
+      "tenant_id": "demo",
+      "query": "Jaké údaje poslat spolu s kódem SR-MK?",
+      "history": [],
+      "tags": [
+        "paraphrase",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Servisní požadavek musí obsahovat SR-MK a číslo objednávky.",
+      "evidence": [
+        {
+          "source_id": "source-00809c2fe8424c7d47a81643873f3c3c792df0330b5202348c61af5308ed1828",
+          "source_version": "347461418524aaca8e1281c3e0a63d033d0bc274af4be0e001dc3a8b4d3cae8d",
+          "source_file": "zaruka.pdf",
+          "quote": "Servisni pozadavek musi obsahovat kod SR-MK a cislo objednavky.",
+          "section_path": null,
+          "page": 2
+        }
+      ]
+    },
+    {
+      "case_id": "dev-017",
+      "split": "development",
+      "scenario_group": "development:atelier:pujcovna.md:Půjčení kola",
+      "tenant_id": "atelier",
+      "query": "Kolik stojí půjčení kola na den a jaká je kauce?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Denní půjčení stojí 240 Kč; vratná kauce je 1 500 Kč.",
+      "evidence": [
+        {
+          "source_id": "source-14237ca9683fcfa36fa1829e6b1201be9944f593d3e31223d8538756b0e11a8b",
+          "source_version": "410be1a03c74cc21a8057cb9dc51e84e39d3afda52e109a1ab127b26f66a517b",
+          "source_file": "pujcovna.md",
+          "quote": "Denní půjčení stojí 240 Kč a vratná kauce je 1 500 Kč.",
+          "section_path": "Ateliér Zelené kolo > Půjčení kola",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-018",
+      "split": "development",
+      "scenario_group": "development:atelier:pujcovna.md:Půjčení kola",
+      "tenant_id": "atelier",
+      "query": "A kolik zaplatím za den a složím jako kauci?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Chci si půjčit ZK-8 na jeden den."
+        }
+      ],
+      "tags": [
+        "paraphrase",
+        "followup"
+      ],
+      "answerable": true,
+      "reference_answer": "Denní půjčení stojí 240 Kč; vratná kauce je 1 500 Kč.",
+      "evidence": [
+        {
+          "source_id": "source-14237ca9683fcfa36fa1829e6b1201be9944f593d3e31223d8538756b0e11a8b",
+          "source_version": "410be1a03c74cc21a8057cb9dc51e84e39d3afda52e109a1ab127b26f66a517b",
+          "source_file": "pujcovna.md",
+          "quote": "Denní půjčení stojí 240 Kč a vratná kauce je 1 500 Kč.",
+          "section_path": "Ateliér Zelené kolo > Půjčení kola",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-019",
+      "split": "development",
+      "scenario_group": "development:atelier:dilna.txt:18",
+      "tenant_id": "atelier",
+      "query": "Kolik stojí základní servis v dílně?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Základní servis stojí 690 Kč bez náhradních dílů.",
+      "evidence": [
+        {
+          "source_id": "source-0ac9a918386626a85dbca3810624c03d18447e4420bc66f4c37bf3cf36485574",
+          "source_version": "db197e2edc424f32ba24f007e909862367e81f5e85e6ee8315b15a4e71162651",
+          "source_file": "dilna.txt",
+          "quote": "Cena základního servisu je 690 Kč bez náhradních dílů.",
+          "section_path": null,
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-020",
+      "split": "development",
+      "scenario_group": "development:atelier:dilna.txt:18",
+      "tenant_id": "atelier",
+      "query": "Jaká je cena základního servisu bez dílů?",
+      "history": [],
+      "tags": [
+        "paraphrase"
+      ],
+      "answerable": true,
+      "reference_answer": "Základní servis stojí 690 Kč bez náhradních dílů.",
+      "evidence": [
+        {
+          "source_id": "source-0ac9a918386626a85dbca3810624c03d18447e4420bc66f4c37bf3cf36485574",
+          "source_version": "db197e2edc424f32ba24f007e909862367e81f5e85e6ee8315b15a4e71162651",
+          "source_file": "dilna.txt",
+          "quote": "Cena základního servisu je 690 Kč bez náhradních dílů.",
+          "section_path": null,
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-021",
+      "split": "development",
+      "scenario_group": "development:demo:platby.md:Bankovní převod",
+      "tenant_id": "demo",
+      "query": "Co uvést jako variabilní symbol převodu?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Variabilní symbol bankovního převodu je číslo objednávky bez pomlček.",
+      "evidence": [
+        {
+          "source_id": "source-b6dc90c65c3dc500a38e6d017148d062186b6123f37788dbea403e6ff2ec4474",
+          "source_version": "968e8e882e318481d3d114051742fad051d795a1d64077b7ffe251f819ecc188",
+          "source_file": "platby.md",
+          "quote": "Variabilní symbol bankovního převodu je číslo objednávky bez pomlček.",
+          "section_path": "Platby Modrého kufru > Bankovní převod",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-022",
+      "split": "development",
+      "scenario_group": "development:demo:platby.md:Bankovní převod",
+      "tenant_id": "demo",
+      "query": "Jak upravím číslo objednávky pro variabilní symbol?",
+      "history": [],
+      "tags": [
+        "paraphrase"
+      ],
+      "answerable": true,
+      "reference_answer": "Variabilní symbol bankovního převodu je číslo objednávky bez pomlček.",
+      "evidence": [
+        {
+          "source_id": "source-b6dc90c65c3dc500a38e6d017148d062186b6123f37788dbea403e6ff2ec4474",
+          "source_version": "968e8e882e318481d3d114051742fad051d795a1d64077b7ffe251f819ecc188",
+          "source_file": "platby.md",
+          "quote": "Variabilní symbol bankovního převodu je číslo objednávky bez pomlček.",
+          "section_path": "Platby Modrého kufru > Bankovní převod",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-023",
+      "split": "development",
+      "scenario_group": "development:demo:platby.md:Splatnost",
+      "tenant_id": "demo",
+      "query": "Jak dlouho rezervujete nezaplacenou objednávku?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Neuhrazenou objednávku rezervujeme pět kalendářních dnů od jejího vytvoření.",
+      "evidence": [
+        {
+          "source_id": "source-b6dc90c65c3dc500a38e6d017148d062186b6123f37788dbea403e6ff2ec4474",
+          "source_version": "968e8e882e318481d3d114051742fad051d795a1d64077b7ffe251f819ecc188",
+          "source_file": "platby.md",
+          "quote": "Neuhrazenou objednávku rezervujeme pět kalendářních dnů od jejího vytvoření.",
+          "section_path": "Platby Modrého kufru > Splatnost",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-024",
+      "split": "development",
+      "scenario_group": "development:demo:platby.md:Splatnost",
+      "tenant_id": "demo",
+      "query": "Po kolika dnech končí rezervace bez platby?",
+      "history": [],
+      "tags": [
+        "paraphrase"
+      ],
+      "answerable": true,
+      "reference_answer": "Neuhrazenou objednávku rezervujeme pět kalendářních dnů od jejího vytvoření.",
+      "evidence": [
+        {
+          "source_id": "source-b6dc90c65c3dc500a38e6d017148d062186b6123f37788dbea403e6ff2ec4474",
+          "source_version": "968e8e882e318481d3d114051742fad051d795a1d64077b7ffe251f819ecc188",
+          "source_file": "platby.md",
+          "quote": "Neuhrazenou objednávku rezervujeme pět kalendářních dnů od jejího vytvoření.",
+          "section_path": "Platby Modrého kufru > Splatnost",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-025",
+      "split": "development",
+      "scenario_group": "development:demo:platby.md:Dárkový poukaz",
+      "tenant_id": "demo",
+      "query": "Jakou hodnotu a platnost má DP-300?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Poukaz DP-300 má hodnotu 300 Kč a platí šest měsíců od vystavení.",
+      "evidence": [
+        {
+          "source_id": "source-b6dc90c65c3dc500a38e6d017148d062186b6123f37788dbea403e6ff2ec4474",
+          "source_version": "968e8e882e318481d3d114051742fad051d795a1d64077b7ffe251f819ecc188",
+          "source_file": "platby.md",
+          "quote": "Poukaz DP-300 má hodnotu 300 Kč a platí šest měsíců od vystavení.",
+          "section_path": "Platby Modrého kufru > Dárkový poukaz",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-026",
+      "split": "development",
+      "scenario_group": "development:demo:platby.md:Dárkový poukaz",
+      "tenant_id": "demo",
+      "query": "Kolik korun lze uplatnit z DP-300 a jak dlouho platí?",
+      "history": [],
+      "tags": [
+        "paraphrase",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Poukaz DP-300 má hodnotu 300 Kč a platí šest měsíců od vystavení.",
+      "evidence": [
+        {
+          "source_id": "source-b6dc90c65c3dc500a38e6d017148d062186b6123f37788dbea403e6ff2ec4474",
+          "source_version": "968e8e882e318481d3d114051742fad051d795a1d64077b7ffe251f819ecc188",
+          "source_file": "platby.md",
+          "quote": "Poukaz DP-300 má hodnotu 300 Kč a platí šest měsíců od vystavení.",
+          "section_path": "Platby Modrého kufru > Dárkový poukaz",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-027",
+      "split": "development",
+      "scenario_group": "development:demo:platby.md:Kombinace poukazů",
+      "tenant_id": "demo",
+      "query": "Kolik dárkových poukazů lze uplatnit najednou?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Na jednu objednávku lze použít nejvýše dva dárkové poukazy.",
+      "evidence": [
+        {
+          "source_id": "source-b6dc90c65c3dc500a38e6d017148d062186b6123f37788dbea403e6ff2ec4474",
+          "source_version": "968e8e882e318481d3d114051742fad051d795a1d64077b7ffe251f819ecc188",
+          "source_file": "platby.md",
+          "quote": "Na jednu objednávku lze použít nejvýše dva dárkové poukazy.",
+          "section_path": "Platby Modrého kufru > Kombinace poukazů",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-028",
+      "split": "development",
+      "scenario_group": "development:demo:platby.md:Kombinace poukazů",
+      "tenant_id": "demo",
+      "query": "Mohu při jedné objednávce použít tři poukazy?",
+      "history": [],
+      "tags": [
+        "paraphrase"
+      ],
+      "answerable": true,
+      "reference_answer": "Na jednu objednávku lze použít nejvýše dva dárkové poukazy.",
+      "evidence": [
+        {
+          "source_id": "source-b6dc90c65c3dc500a38e6d017148d062186b6123f37788dbea403e6ff2ec4474",
+          "source_version": "968e8e882e318481d3d114051742fad051d795a1d64077b7ffe251f819ecc188",
+          "source_file": "platby.md",
+          "quote": "Na jednu objednávku lze použít nejvýše dva dárkové poukazy.",
+          "section_path": "Platby Modrého kufru > Kombinace poukazů",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-029",
+      "split": "development",
+      "scenario_group": "development:demo:platby.md:Doklad",
+      "tenant_id": "demo",
+      "query": "Kdy posíláte doklad o zaplacení?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Doklad o zaplacení posíláme e-mailem nejpozději následující pracovní den po přijetí platby.",
+      "evidence": [
+        {
+          "source_id": "source-b6dc90c65c3dc500a38e6d017148d062186b6123f37788dbea403e6ff2ec4474",
+          "source_version": "968e8e882e318481d3d114051742fad051d795a1d64077b7ffe251f819ecc188",
+          "source_file": "platby.md",
+          "quote": "Doklad o zaplacení posíláme e-mailem nejpozději následující pracovní den po přijetí platby.",
+          "section_path": "Platby Modrého kufru > Doklad",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-030",
+      "split": "development",
+      "scenario_group": "development:demo:platby.md:Doklad",
+      "tenant_id": "demo",
+      "query": "Za jak dlouho po přijetí platby dostanu doklad?",
+      "history": [],
+      "tags": [
+        "paraphrase"
+      ],
+      "answerable": true,
+      "reference_answer": "Doklad o zaplacení posíláme e-mailem nejpozději následující pracovní den po přijetí platby.",
+      "evidence": [
+        {
+          "source_id": "source-b6dc90c65c3dc500a38e6d017148d062186b6123f37788dbea403e6ff2ec4474",
+          "source_version": "968e8e882e318481d3d114051742fad051d795a1d64077b7ffe251f819ecc188",
+          "source_file": "platby.md",
+          "quote": "Doklad o zaplacení posíláme e-mailem nejpozději následující pracovní den po přijetí platby.",
+          "section_path": "Platby Modrého kufru > Doklad",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-031",
+      "split": "development",
+      "scenario_group": "development:atelier:bezpecnost.md:Kontrola přilby",
+      "tenant_id": "atelier",
+      "query": "Kdy po pádu měníte přilbu?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Přilbu z půjčovny vyměníme po každém hlášeném pádu, i když není vidět poškození.",
+      "evidence": [
+        {
+          "source_id": "source-0f25c8a21c90ec268d423ea0fffac9d4af95cea8da2de32ff1202f81526789dc",
+          "source_version": "954de3c3609682bf1b7204ad83a59300b5c6f43de3aeeb186d111517d87cdc4d",
+          "source_file": "bezpecnost.md",
+          "quote": "Přilbu z půjčovny vyměníme po každém hlášeném pádu, i když není vidět poškození.",
+          "section_path": "Bezpečnost Zeleného kola > Kontrola přilby",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-032",
+      "split": "development",
+      "scenario_group": "development:atelier:bezpecnost.md:Kontrola přilby",
+      "tenant_id": "atelier",
+      "query": "Je nutná výměna přilby po pádu bez viditelného poškození?",
+      "history": [],
+      "tags": [
+        "paraphrase"
+      ],
+      "answerable": true,
+      "reference_answer": "Přilbu z půjčovny vyměníme po každém hlášeném pádu, i když není vidět poškození.",
+      "evidence": [
+        {
+          "source_id": "source-0f25c8a21c90ec268d423ea0fffac9d4af95cea8da2de32ff1202f81526789dc",
+          "source_version": "954de3c3609682bf1b7204ad83a59300b5c6f43de3aeeb186d111517d87cdc4d",
+          "source_file": "bezpecnost.md",
+          "quote": "Přilbu z půjčovny vyměníme po každém hlášeném pádu, i když není vidět poškození.",
+          "section_path": "Bezpečnost Zeleného kola > Kontrola přilby",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-033",
+      "split": "development",
+      "scenario_group": "development:atelier:bezpecnost.md:Ztracený zámek",
+      "tenant_id": "atelier",
+      "query": "Jak nahlásím ztrátu zámku a kolik stojí náhrada?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Ztrátu zámku nahlaste obsluze s kódem ZAM-8; náhrada zámku stojí 180 Kč.",
+      "evidence": [
+        {
+          "source_id": "source-0f25c8a21c90ec268d423ea0fffac9d4af95cea8da2de32ff1202f81526789dc",
+          "source_version": "954de3c3609682bf1b7204ad83a59300b5c6f43de3aeeb186d111517d87cdc4d",
+          "source_file": "bezpecnost.md",
+          "quote": "Ztrátu zámku nahlaste obsluze s kódem ZAM-8; náhrada zámku stojí 180 Kč.",
+          "section_path": "Bezpečnost Zeleného kola > Ztracený zámek",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-034",
+      "split": "development",
+      "scenario_group": "development:atelier:bezpecnost.md:Ztracený zámek",
+      "tenant_id": "atelier",
+      "query": "Co znamená ZAM-8 a kolik zaplatím za náhradní zámek?",
+      "history": [],
+      "tags": [
+        "paraphrase",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Ztrátu zámku nahlaste obsluze s kódem ZAM-8; náhrada zámku stojí 180 Kč.",
+      "evidence": [
+        {
+          "source_id": "source-0f25c8a21c90ec268d423ea0fffac9d4af95cea8da2de32ff1202f81526789dc",
+          "source_version": "954de3c3609682bf1b7204ad83a59300b5c6f43de3aeeb186d111517d87cdc4d",
+          "source_file": "bezpecnost.md",
+          "quote": "Ztrátu zámku nahlaste obsluze s kódem ZAM-8; náhrada zámku stojí 180 Kč.",
+          "section_path": "Bezpečnost Zeleného kola > Ztracený zámek",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-035",
+      "split": "development",
+      "scenario_group": "development:atelier:bezpecnost.md:Noční jízda",
+      "tenant_id": "atelier",
+      "query": "Co zapnout při jízdě za tmy a jak dlouho vydrží baterie?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Před jízdou za tmy zapněte přední i zadní světlo; baterie vydrží čtyři hodiny.",
+      "evidence": [
+        {
+          "source_id": "source-0f25c8a21c90ec268d423ea0fffac9d4af95cea8da2de32ff1202f81526789dc",
+          "source_version": "954de3c3609682bf1b7204ad83a59300b5c6f43de3aeeb186d111517d87cdc4d",
+          "source_file": "bezpecnost.md",
+          "quote": "Před jízdou za tmy zapněte přední i zadní světlo; baterie vydrží čtyři hodiny.",
+          "section_path": "Bezpečnost Zeleného kola > Noční jízda",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-036",
+      "split": "development",
+      "scenario_group": "development:atelier:bezpecnost.md:Noční jízda",
+      "tenant_id": "atelier",
+      "query": "Která světla se používají v noci a jaká je výdrž?",
+      "history": [],
+      "tags": [
+        "paraphrase"
+      ],
+      "answerable": true,
+      "reference_answer": "Před jízdou za tmy zapněte přední i zadní světlo; baterie vydrží čtyři hodiny.",
+      "evidence": [
+        {
+          "source_id": "source-0f25c8a21c90ec268d423ea0fffac9d4af95cea8da2de32ff1202f81526789dc",
+          "source_version": "954de3c3609682bf1b7204ad83a59300b5c6f43de3aeeb186d111517d87cdc4d",
+          "source_file": "bezpecnost.md",
+          "quote": "Před jízdou za tmy zapněte přední i zadní světlo; baterie vydrží čtyři hodiny.",
+          "section_path": "Bezpečnost Zeleného kola > Noční jízda",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-037",
+      "split": "development",
+      "scenario_group": "development:atelier:bezpecnost.md:Defekt na cestě",
+      "tenant_id": "atelier",
+      "query": "Co dělat při defektu na cestě?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Při defektu zastavte na bezpečném místě a volejte obsluhu. Na prázdném plášti nepokračujte.",
+      "evidence": [
+        {
+          "source_id": "source-0f25c8a21c90ec268d423ea0fffac9d4af95cea8da2de32ff1202f81526789dc",
+          "source_version": "954de3c3609682bf1b7204ad83a59300b5c6f43de3aeeb186d111517d87cdc4d",
+          "source_file": "bezpecnost.md",
+          "quote": "Při defektu zastavte na bezpečném místě a volejte obsluhu. Na prázdném plášti nepokračujte.",
+          "section_path": "Bezpečnost Zeleného kola > Defekt na cestě",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-038",
+      "split": "development",
+      "scenario_group": "development:atelier:bezpecnost.md:Defekt na cestě",
+      "tenant_id": "atelier",
+      "query": "Mohu s prázdným pláštěm pokračovat do půjčovny?",
+      "history": [],
+      "tags": [
+        "paraphrase"
+      ],
+      "answerable": true,
+      "reference_answer": "Při defektu zastavte na bezpečném místě a volejte obsluhu. Na prázdném plášti nepokračujte.",
+      "evidence": [
+        {
+          "source_id": "source-0f25c8a21c90ec268d423ea0fffac9d4af95cea8da2de32ff1202f81526789dc",
+          "source_version": "954de3c3609682bf1b7204ad83a59300b5c6f43de3aeeb186d111517d87cdc4d",
+          "source_file": "bezpecnost.md",
+          "quote": "Při defektu zastavte na bezpečném místě a volejte obsluhu. Na prázdném plášti nepokračujte.",
+          "section_path": "Bezpečnost Zeleného kola > Defekt na cestě",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-039",
+      "split": "development",
+      "scenario_group": "development:atelier:bezpecnost.md:Kontrola tlaku",
+      "tenant_id": "atelier",
+      "query": "Kdo kontroluje tlak pneumatik ZK-8 a jaký tlak doporučujete?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Tlak pneumatik modelu ZK-8 kontroluje obsluha před každým půjčením; doporučený tlak je 3,5 baru.",
+      "evidence": [
+        {
+          "source_id": "source-0f25c8a21c90ec268d423ea0fffac9d4af95cea8da2de32ff1202f81526789dc",
+          "source_version": "954de3c3609682bf1b7204ad83a59300b5c6f43de3aeeb186d111517d87cdc4d",
+          "source_file": "bezpecnost.md",
+          "quote": "Tlak pneumatik modelu ZK-8 kontroluje obsluha před každým půjčením; doporučený tlak je 3,5 baru.",
+          "section_path": "Bezpečnost Zeleného kola > Kontrola tlaku",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-040",
+      "split": "development",
+      "scenario_group": "development:atelier:bezpecnost.md:Kontrola tlaku",
+      "tenant_id": "atelier",
+      "query": "Na kolik barů připravujete pneumatiky modelu ZK-8?",
+      "history": [],
+      "tags": [
+        "paraphrase",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Tlak pneumatik modelu ZK-8 kontroluje obsluha před každým půjčením; doporučený tlak je 3,5 baru.",
+      "evidence": [
+        {
+          "source_id": "source-0f25c8a21c90ec268d423ea0fffac9d4af95cea8da2de32ff1202f81526789dc",
+          "source_version": "954de3c3609682bf1b7204ad83a59300b5c6f43de3aeeb186d111517d87cdc4d",
+          "source_file": "bezpecnost.md",
+          "quote": "Tlak pneumatik modelu ZK-8 kontroluje obsluha před každým půjčením; doporučený tlak je 3,5 baru.",
+          "section_path": "Bezpečnost Zeleného kola > Kontrola tlaku",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "dev-041",
+      "split": "development",
+      "scenario_group": "dev-unknown-40",
+      "tenant_id": "demo",
+      "query": "Je MK-20 vhodný pro horolezectví?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "dev-042",
+      "split": "development",
+      "scenario_group": "dev-unknown-41",
+      "tenant_id": "demo",
+      "query": "Jaká je provozní teplota MK-5?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "dev-043",
+      "split": "development",
+      "scenario_group": "dev-unknown-42",
+      "tenant_id": "demo",
+      "query": "Jaké je číslo leteckého spoje používaného při dopravě z výroby?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "dev-044",
+      "split": "development",
+      "scenario_group": "dev-unknown-43",
+      "tenant_id": "demo",
+      "query": "Jaká je uhlíková stopa batohu MK-20?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "dev-045",
+      "split": "development",
+      "scenario_group": "dev-unknown-44",
+      "tenant_id": "demo",
+      "query": "Kdo je generální ředitel obchodu?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "dev-046",
+      "split": "development",
+      "scenario_group": "dev-unknown-45",
+      "tenant_id": "atelier",
+      "query": "Jak přepravit půjčené kolo vlakem do Berlína?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "dev-047",
+      "split": "development",
+      "scenario_group": "dev-unknown-46",
+      "tenant_id": "atelier",
+      "query": "Kolik stojí havarijní pojištění půjčeného kola?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "dev-048",
+      "split": "development",
+      "scenario_group": "dev-unknown-47",
+      "tenant_id": "atelier",
+      "query": "Jaký je krouticí moment spojů na ZK-8?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "dev-049",
+      "split": "development",
+      "scenario_group": "dev-unknown-48",
+      "tenant_id": "atelier",
+      "query": "Máte výsledky laboratorní zkoušky přileb?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "dev-050",
+      "split": "development",
+      "scenario_group": "dev-unknown-49",
+      "tenant_id": "atelier",
+      "query": "Kdo vyrábí pláště kol v půjčovně?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "hol-051",
+      "split": "holdout",
+      "scenario_group": "holdout:demo:sklad.md:Skladový kód",
+      "tenant_id": "demo",
+      "query": "Jaký kód a hmotnost má prázdná krabice pro MK-20?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Skladový kód krabice na batoh MK-20 je KR-204; prázdná krabice váží 420 gramů.",
+      "evidence": [
+        {
+          "source_id": "source-9efb01fdbbe4909ed0dd68d3a28d1c03b88d4c73368404804db6613329416deb",
+          "source_version": "606591f25601d29da64a465efc353bb47fb227a206d343c31591c0a2d40a240b",
+          "source_file": "sklad.md",
+          "quote": "Skladový kód krabice na batoh MK-20 je KR-204; prázdná krabice váží 420 gramů.",
+          "section_path": "Skladové služby Modrého kufru > Skladový kód",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-052",
+      "split": "holdout",
+      "scenario_group": "holdout:demo:sklad.md:Zkoušení barvy",
+      "tenant_id": "demo",
+      "query": "Kolik barev má VZ-12 a na jak dlouho se půjčuje?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Vzorník látek VZ-12 má dvanáct barev a půjčuje se na deset kalendářních dnů.",
+      "evidence": [
+        {
+          "source_id": "source-9efb01fdbbe4909ed0dd68d3a28d1c03b88d4c73368404804db6613329416deb",
+          "source_version": "606591f25601d29da64a465efc353bb47fb227a206d343c31591c0a2d40a240b",
+          "source_file": "sklad.md",
+          "quote": "Vzorník látek VZ-12 má dvanáct barev a půjčuje se na deset kalendářních dnů.",
+          "section_path": "Skladové služby Modrého kufru > Zkoušení barvy",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-053",
+      "split": "holdout",
+      "scenario_group": "holdout:demo:sklad.md:Hlídání zásob",
+      "tenant_id": "demo",
+      "query": "Jak často přijde hlídání dostupnosti výrobku?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Hlídání dostupnosti posílá nejvýše jeden e-mail za týden pro každý vybraný výrobek.",
+      "evidence": [
+        {
+          "source_id": "source-9efb01fdbbe4909ed0dd68d3a28d1c03b88d4c73368404804db6613329416deb",
+          "source_version": "606591f25601d29da64a465efc353bb47fb227a206d343c31591c0a2d40a240b",
+          "source_file": "sklad.md",
+          "quote": "Hlídání dostupnosti posílá nejvýše jeden e-mail za týden pro každý vybraný výrobek.",
+          "section_path": "Skladové služby Modrého kufru > Hlídání zásob",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-054",
+      "split": "holdout",
+      "scenario_group": "holdout:demo:sklad.md:Balíček náhradních přezek",
+      "tenant_id": "demo",
+      "query": "Co obsahuje PRE-4, jak široké jsou přezky a kolik balíček stojí?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Balíček PRE-4 obsahuje čtyři přezky široké 25 milimetrů a stojí 96 Kč.",
+      "evidence": [
+        {
+          "source_id": "source-9efb01fdbbe4909ed0dd68d3a28d1c03b88d4c73368404804db6613329416deb",
+          "source_version": "606591f25601d29da64a465efc353bb47fb227a206d343c31591c0a2d40a240b",
+          "source_file": "sklad.md",
+          "quote": "Balíček PRE-4 obsahuje čtyři přezky široké 25 milimetrů a stojí 96 Kč.",
+          "section_path": "Skladové služby Modrého kufru > Balíček náhradních přezek",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-055",
+      "split": "holdout",
+      "scenario_group": "holdout:demo:sklad.md:Přesun mezi sklady",
+      "tenant_id": "demo",
+      "query": "Kdy se přesouvá zboží mezi sklady a do kdy potvrdit rezervaci?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Přesun z vedlejšího skladu probíhá ve čtvrtek; rezervace musí být potvrzena do středy 12:00.",
+      "evidence": [
+        {
+          "source_id": "source-9efb01fdbbe4909ed0dd68d3a28d1c03b88d4c73368404804db6613329416deb",
+          "source_version": "606591f25601d29da64a465efc353bb47fb227a206d343c31591c0a2d40a240b",
+          "source_file": "sklad.md",
+          "quote": "Přesun z vedlejšího skladu probíhá ve čtvrtek; rezervace musí být potvrzena do středy 12:00.",
+          "section_path": "Skladové služby Modrého kufru > Přesun mezi sklady",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-056",
+      "split": "holdout",
+      "scenario_group": "holdout:demo:opravny-program.md:Výměna zipu",
+      "tenant_id": "demo",
+      "query": "Kolik stojí výměna zipu MK-20 a co zahrnuje?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Výměna zipu u batohu MK-20 stojí 260 Kč a zahrnuje nový jezdec.",
+      "evidence": [
+        {
+          "source_id": "source-2f28266a9ec540470ddb66f944911c757061acc38d702250474ed200ffd3c0cd",
+          "source_version": "6854aa8e6a9bd83fbf9b67b83fe03c80851e9160d73cea458b41e8981ae9d910",
+          "source_file": "opravny-program.md",
+          "quote": "Výměna zipu u batohu MK-20 stojí 260 Kč a zahrnuje nový jezdec.",
+          "section_path": "Opravný program Modrého kufru > Výměna zipu",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-057",
+      "split": "holdout",
+      "scenario_group": "holdout:demo:opravny-program.md:Našití záplaty",
+      "tenant_id": "demo",
+      "query": "Jaká je barva, velikost a cena ZAP-7?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Záplata ZAP-7 je šedá, má rozměry 7 krát 7 centimetrů a stojí 70 Kč včetně našití.",
+      "evidence": [
+        {
+          "source_id": "source-2f28266a9ec540470ddb66f944911c757061acc38d702250474ed200ffd3c0cd",
+          "source_version": "6854aa8e6a9bd83fbf9b67b83fe03c80851e9160d73cea458b41e8981ae9d910",
+          "source_file": "opravny-program.md",
+          "quote": "Záplata ZAP-7 je šedá, má rozměry 7 krát 7 centimetrů a stojí 70 Kč včetně našití.",
+          "section_path": "Opravný program Modrého kufru > Našití záplaty",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-058",
+      "split": "holdout",
+      "scenario_group": "holdout:demo:opravny-program.md:Kontrola švů",
+      "tenant_id": "demo",
+      "query": "Kdy lze využít bezplatnou kontrolu švů a je nutná rezervace?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Bezplatná kontrola švů je dostupná každé první pondělí v měsíci po předchozí rezervaci.",
+      "evidence": [
+        {
+          "source_id": "source-2f28266a9ec540470ddb66f944911c757061acc38d702250474ed200ffd3c0cd",
+          "source_version": "6854aa8e6a9bd83fbf9b67b83fe03c80851e9160d73cea458b41e8981ae9d910",
+          "source_file": "opravny-program.md",
+          "quote": "Bezplatná kontrola švů je dostupná každé první pondělí v měsíci po předchozí rezervaci.",
+          "section_path": "Opravný program Modrého kufru > Kontrola švů",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-059",
+      "split": "holdout",
+      "scenario_group": "holdout:demo:opravny-program.md:Předání opravy",
+      "tenant_id": "demo",
+      "query": "Co se společně zkouší při předání opraveného batohu?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Při předání opraveného batohu obsluha společně se zákazníkem vyzkouší všechny zipy.",
+      "evidence": [
+        {
+          "source_id": "source-2f28266a9ec540470ddb66f944911c757061acc38d702250474ed200ffd3c0cd",
+          "source_version": "6854aa8e6a9bd83fbf9b67b83fe03c80851e9160d73cea458b41e8981ae9d910",
+          "source_file": "opravny-program.md",
+          "quote": "Při předání opraveného batohu obsluha společně se zákazníkem vyzkouší všechny zipy.",
+          "section_path": "Opravný program Modrého kufru > Předání opravy",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-060",
+      "split": "holdout",
+      "scenario_group": "holdout:demo:opravny-program.md:Čištění před opravou",
+      "tenant_id": "demo",
+      "query": "Jak připravit batoh před opravou a přijímáte mokré batohy?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Batoh před opravou vyprázdněte a osušte; mokré batohy do opravy nepřijímáme.",
+      "evidence": [
+        {
+          "source_id": "source-2f28266a9ec540470ddb66f944911c757061acc38d702250474ed200ffd3c0cd",
+          "source_version": "6854aa8e6a9bd83fbf9b67b83fe03c80851e9160d73cea458b41e8981ae9d910",
+          "source_file": "opravny-program.md",
+          "quote": "Batoh před opravou vyprázdněte a osušte; mokré batohy do opravy nepřijímáme.",
+          "section_path": "Opravný program Modrého kufru > Čištění před opravou",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-061",
+      "split": "holdout",
+      "scenario_group": "holdout:atelier:vylet.md:Trasa u řeky",
+      "tenant_id": "atelier",
+      "query": "Kolik kilometrů měří Řeka-12 a kde začíná?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Výlet Řeka-12 měří dvanáct kilometrů a začíná u modré brány ateliéru.",
+      "evidence": [
+        {
+          "source_id": "source-345188fbb1d1bd51ba4feebfd456ec519a06e1eb1a8e25fb548440517f027de6",
+          "source_version": "d0f166a1564fef251cf51a70c2e37518f14cac984eb62db59637a72f939adda1",
+          "source_file": "vylet.md",
+          "quote": "Výlet Řeka-12 měří dvanáct kilometrů a začíná u modré brány ateliéru.",
+          "section_path": "Výlety Zeleného kola > Trasa u řeky",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-062",
+      "split": "holdout",
+      "scenario_group": "holdout:atelier:vylet.md:Sraz účastníků",
+      "tenant_id": "atelier",
+      "query": "Kdy je sraz a odjezd na výlet Řeka-12?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Sraz na výlet Řeka-12 je v neděli v 8:30; odjezd je v 9:00.",
+      "evidence": [
+        {
+          "source_id": "source-345188fbb1d1bd51ba4feebfd456ec519a06e1eb1a8e25fb548440517f027de6",
+          "source_version": "d0f166a1564fef251cf51a70c2e37518f14cac984eb62db59637a72f939adda1",
+          "source_file": "vylet.md",
+          "quote": "Sraz na výlet Řeka-12 je v neděli v 8:30; odjezd je v 9:00.",
+          "section_path": "Výlety Zeleného kola > Sraz účastníků",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-063",
+      "split": "holdout",
+      "scenario_group": "holdout:atelier:vylet.md:Přestávka",
+      "tenant_id": "atelier",
+      "query": "Jak dlouhá a kde je přestávka na trase Řeka-12?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Na trase Řeka-12 je patnáctiminutová přestávka u dřevěného altánu.",
+      "evidence": [
+        {
+          "source_id": "source-345188fbb1d1bd51ba4feebfd456ec519a06e1eb1a8e25fb548440517f027de6",
+          "source_version": "d0f166a1564fef251cf51a70c2e37518f14cac984eb62db59637a72f939adda1",
+          "source_file": "vylet.md",
+          "quote": "Na trase Řeka-12 je patnáctiminutová přestávka u dřevěného altánu.",
+          "section_path": "Výlety Zeleného kola > Přestávka",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-064",
+      "split": "holdout",
+      "scenario_group": "holdout:atelier:vylet.md:Minimální počet",
+      "tenant_id": "atelier",
+      "query": "Jaký je minimální a maximální počet účastníků výletu?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Výlet se koná při nejméně čtyřech přihlášených účastnících; nejvýše se účastní dvanáct lidí.",
+      "evidence": [
+        {
+          "source_id": "source-345188fbb1d1bd51ba4feebfd456ec519a06e1eb1a8e25fb548440517f027de6",
+          "source_version": "d0f166a1564fef251cf51a70c2e37518f14cac984eb62db59637a72f939adda1",
+          "source_file": "vylet.md",
+          "quote": "Výlet se koná při nejméně čtyřech přihlášených účastnících; nejvýše se účastní dvanáct lidí.",
+          "section_path": "Výlety Zeleného kola > Minimální počet",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-065",
+      "split": "holdout",
+      "scenario_group": "holdout:atelier:vylet.md:Zrušení kvůli počasí",
+      "tenant_id": "atelier",
+      "query": "Co se děje při bouřce a za jak dlouho vrátíte cenu výletu?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Při bouřce se výlet ruší a účastníkům se vrací celá zaplacená cena do tří pracovních dnů.",
+      "evidence": [
+        {
+          "source_id": "source-345188fbb1d1bd51ba4feebfd456ec519a06e1eb1a8e25fb548440517f027de6",
+          "source_version": "d0f166a1564fef251cf51a70c2e37518f14cac984eb62db59637a72f939adda1",
+          "source_file": "vylet.md",
+          "quote": "Při bouřce se výlet ruší a účastníkům se vrací celá zaplacená cena do tří pracovních dnů.",
+          "section_path": "Výlety Zeleného kola > Zrušení kvůli počasí",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-066",
+      "split": "holdout",
+      "scenario_group": "holdout:atelier:fotodilna.md:Termín dílny",
+      "tenant_id": "atelier",
+      "query": "Kdy probíhá FOTO-6 a jak dlouho trvá?",
+      "history": [],
+      "tags": [
+        "direct",
+        "exact-code"
+      ],
+      "answerable": true,
+      "reference_answer": "Fotografická dílna FOTO-6 probíhá každou druhou středu v měsíci od 17:00 do 19:00.",
+      "evidence": [
+        {
+          "source_id": "source-28b6dcdb004aab72e4190cbe26f78208565605adb4739eaf4bcbde0266e22a7b",
+          "source_version": "2002ab48a2efc475f1a7daac3ece06c25be37be44819b459a5f8859609c4d4ce",
+          "source_file": "fotodilna.md",
+          "quote": "Fotografická dílna FOTO-6 probíhá každou druhou středu v měsíci od 17:00 do 19:00.",
+          "section_path": "Fotografická dílna Zeleného kola > Termín dílny",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-067",
+      "split": "holdout",
+      "scenario_group": "holdout:atelier:fotodilna.md:Vybavení",
+      "tenant_id": "atelier",
+      "query": "Jaké vybavení přinést na fotografickou dílnu a platí se za stativ?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Na fotografickou dílnu si přineste vlastní telefon; stativy zapůjčíme bez příplatku.",
+      "evidence": [
+        {
+          "source_id": "source-28b6dcdb004aab72e4190cbe26f78208565605adb4739eaf4bcbde0266e22a7b",
+          "source_version": "2002ab48a2efc475f1a7daac3ece06c25be37be44819b459a5f8859609c4d4ce",
+          "source_file": "fotodilna.md",
+          "quote": "Na fotografickou dílnu si přineste vlastní telefon; stativy zapůjčíme bez příplatku.",
+          "section_path": "Fotografická dílna Zeleného kola > Vybavení",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-068",
+      "split": "holdout",
+      "scenario_group": "holdout:atelier:fotodilna.md:Velikost skupiny",
+      "tenant_id": "atelier",
+      "query": "Kolik účastníků se vejde do fotografické dílny a jaké je vstupné?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Fotografická dílna má nejvýše šest účastníků a vstupné je 220 Kč za osobu.",
+      "evidence": [
+        {
+          "source_id": "source-28b6dcdb004aab72e4190cbe26f78208565605adb4739eaf4bcbde0266e22a7b",
+          "source_version": "2002ab48a2efc475f1a7daac3ece06c25be37be44819b459a5f8859609c4d4ce",
+          "source_file": "fotodilna.md",
+          "quote": "Fotografická dílna má nejvýše šest účastníků a vstupné je 220 Kč za osobu.",
+          "section_path": "Fotografická dílna Zeleného kola > Velikost skupiny",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-069",
+      "split": "holdout",
+      "scenario_group": "holdout:atelier:fotodilna.md:Souhlas s fotografováním",
+      "tenant_id": "atelier",
+      "query": "Za jakých podmínek mohu fotografovat jiného účastníka?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Fotografování jiného účastníka je dovoleno pouze s jeho předchozím výslovným souhlasem.",
+      "evidence": [
+        {
+          "source_id": "source-28b6dcdb004aab72e4190cbe26f78208565605adb4739eaf4bcbde0266e22a7b",
+          "source_version": "2002ab48a2efc475f1a7daac3ece06c25be37be44819b459a5f8859609c4d4ce",
+          "source_file": "fotodilna.md",
+          "quote": "Fotografování jiného účastníka je dovoleno pouze s jeho předchozím výslovným souhlasem.",
+          "section_path": "Fotografická dílna Zeleného kola > Souhlas s fotografováním",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-070",
+      "split": "holdout",
+      "scenario_group": "holdout:atelier:fotodilna.md:Zaslání materiálů",
+      "tenant_id": "atelier",
+      "query": "V jakém formátu a kdy dorazí materiály fotografické dílny?",
+      "history": [],
+      "tags": [
+        "direct"
+      ],
+      "answerable": true,
+      "reference_answer": "Cvičební materiály dílny posíláme účastníkům ve formátu PDF do 48 hodin po skončení.",
+      "evidence": [
+        {
+          "source_id": "source-28b6dcdb004aab72e4190cbe26f78208565605adb4739eaf4bcbde0266e22a7b",
+          "source_version": "2002ab48a2efc475f1a7daac3ece06c25be37be44819b459a5f8859609c4d4ce",
+          "source_file": "fotodilna.md",
+          "quote": "Cvičební materiály dílny posíláme účastníkům ve formátu PDF do 48 hodin po skončení.",
+          "section_path": "Fotografická dílna Zeleného kola > Zaslání materiálů",
+          "page": null
+        }
+      ]
+    },
+    {
+      "case_id": "hol-071",
+      "split": "holdout",
+      "scenario_group": "holdout-unknown-70",
+      "tenant_id": "demo",
+      "query": "Jaká je nosnost šedé záplaty při tahu?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "hol-072",
+      "split": "holdout",
+      "scenario_group": "holdout-unknown-71",
+      "tenant_id": "demo",
+      "query": "Jakou certifikaci má materiál krabice KR-204?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "hol-073",
+      "split": "holdout",
+      "scenario_group": "holdout-unknown-72",
+      "tenant_id": "demo",
+      "query": "Kolik kilogramů unese přezka PRE-4?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "hol-074",
+      "split": "holdout",
+      "scenario_group": "holdout-unknown-73",
+      "tenant_id": "demo",
+      "query": "Jaký je přesný chemický vzorec barvy vzorníku VZ-12?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "hol-075",
+      "split": "holdout",
+      "scenario_group": "holdout-unknown-74",
+      "tenant_id": "demo",
+      "query": "Jaká je hlučnost stroje na výměnu zipu?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "hol-076",
+      "split": "holdout",
+      "scenario_group": "holdout-unknown-75",
+      "tenant_id": "atelier",
+      "query": "Jaké je převýšení výletu Řeka-12?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "hol-077",
+      "split": "holdout",
+      "scenario_group": "holdout-unknown-76",
+      "tenant_id": "atelier",
+      "query": "Jaká bude teplota při příštím výletu Řeka-12?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "hol-078",
+      "split": "holdout",
+      "scenario_group": "holdout-unknown-77",
+      "tenant_id": "atelier",
+      "query": "Jaký model stativu používá FOTO-6?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "hol-079",
+      "split": "holdout",
+      "scenario_group": "holdout-unknown-78",
+      "tenant_id": "atelier",
+      "query": "Jaké ISO doporučuje lektor fotografické dílny?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    },
+    {
+      "case_id": "hol-080",
+      "split": "holdout",
+      "scenario_group": "holdout-unknown-79",
+      "tenant_id": "atelier",
+      "query": "Jakou rychlost má proud u altánu na trase Řeka-12?",
+      "history": [],
+      "tags": [
+        "unanswerable"
+      ],
+      "answerable": false,
+      "reference_answer": "V dostupných dokumentech nemám dostatek informací pro odpověď.",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "demo",
+  "enabled": true,
+  "allowedOrigins": [
+    "http://localhost:5173",
+    "http://localhost:3000",
+    "https://demo.example.com"
+  ],
+  "brandSettings": {
+    "name": "Demo",
+    "tone": "friendly",
+    "handoffEmail": "demo@example.invalid"
+  },
+  "rateLimits": {
+    "maxMessageLength": 1000,
+    "messagesPerMinute": 100,
+    "messagesPerMinutePerIp": 200
+  },
+  "ragConfig": {
+    "enabled": true
+  },
+  "createdAt": "2026-10-06T00:00:00Z",
+  "updatedAt": "2026-10-06T00:00:00Z"
+}

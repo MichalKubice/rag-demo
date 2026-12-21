@@ -1,0 +1,32 @@
+{
+  "id": "atelier",
+  "allowedOrigins": [
+    "http://localhost:5173",
+    "http://localhost:3000",
+    "http://127.0.0.1:5173",
+    "http://127.0.0.1:3000"
+  ],
+  "brandSettings": {
+    "name": "Zelené kolo",
+    "tone": "friendly",
+    "handoffEmail": "dilna@example.com",
+    "welcomeMessage": "Ahoj, ptejte se na fiktivní půjčovnu nebo servis.",
+    "fallbackMessage": "Omlouvam se, tomu nerozumim. Chces mluvit s clovekem?"
+  },
+  "rateLimits": {
+    "maxMessageLength": 1000,
+    "messagesPerMinute": 20,
+    "messagesPerMinutePerIp": 60
+  },
+  "ragConfig": {
+    "enabled": true,
+    "settings": {
+      "topK": 5,
+      "fallbackBehavior": "admit_unknown",
+      "cacheEnabled": true
+    }
+  },
+  "enabled": true,
+  "createdAt": "2024-01-01T00:00:00.000Z",
+  "updatedAt": "2024-01-01T00:00:00.000Z"
+}

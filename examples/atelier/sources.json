@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "kind": "markdown",
+      "path": "pujcovna.md"
+    },
+    {
+      "kind": "text",
+      "path": "dilna.txt",
+      "title": "Servisní dílna"
+    },
+    {
+      "kind": "markdown",
+      "path": "bezpecnost.md"
+    },
+    {
+      "kind": "markdown",
+      "path": "vylet.md"
+    },
+    {
+      "kind": "markdown",
+      "path": "fotodilna.md"
+    }
+  ]
+}
